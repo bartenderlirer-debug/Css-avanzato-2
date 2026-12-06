@@ -1,0 +1,23 @@
+
+.logonapoli {width: 30; height: 30px;}
+.tortano {width: 100; height: 150px;}
+.pizza {width: 100; height: 150px;}
+.pasta {width: 100; height: 150px;}
+div h3 {font-size: 16px; color: #9eff66; text-align: center;}
+ .card01 {background-color: #2e8d94; padding: 5px; border-radius: 5px;}
+ .card02 {background-color: #05575a; padding: 5px; border-radius: 5px;}
+ .card03 {background-color: #99acad; padding: 5px; border-radius: 5px;}  
+h1 {font-family: 'Arial', sans-serif; font-size: 20px; color: #998305; text-align: center; margin-top: 00px;}
+.card01 p, .card02 p, .card03 p {font-family: 'monospace', sans-serif; font-size: 14px; color: #da2020; text-align: center; margin-top: 0px;}
+.card01:hover {background-color: #da5e5e; transition: background-color 0.3s ease;}
+.card02:hover {background-color: #da5e5e; transition: background-color 0.3s ease;}
+.card03:hover {background-color: #da5e5e; transition: background-color 0.3s ease;}
+header {background-image: url('./sfondo01.jpg'); background-size: cover; background-position: center; padding: 100px; text-align: center;}
+.nav {display: flex; height: 150px; position:fixed; top: 0px;align-items: center;}    
+nav ul {display:flex; gap: 20px; color:#e6ddae; padding-left: 20px;}
+nav li:hover{border-bottom:2px solid black}  
+.background-color_container {display:flex; gap: 5px; height: auto; align-items:center; justify-content: space-around;margin-bottom: 20px;}
+.footer {background-color: #494f50; display: flex; height: 100px; align-items: center; justify-content: space-around;}
+.up {position: fixed; bottom: 40px; right: 10px;width: 40px; animation-name:UP; animation-duration: 1s; animation-iteration-count: infinite;animation-direction: alternate;}  
+@keyframes UP {0% {transform: translateY(0);} 100% {transform: translateY(-100px);}} 
+@media screen and (max-width:700px) {.background-color_container{display:flex; flex-direction: column; height: 50vh} .footer {flex-direction: column; height: 100px; justify-content: center;padding: 10px;}} 
